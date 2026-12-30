@@ -1,0 +1,21 @@
+# Local Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Locally installed assistant guidance
+.agents/
+.claude/
